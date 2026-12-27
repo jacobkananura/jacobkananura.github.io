@@ -26,6 +26,5 @@ Ulitising applications such as:
 - Designed and assembled a brushless motor in Catia given a mixture of technical drawings, images and instructions to be used in a propeller
 
 ## Individual Projects:
-*Python Monte Carlo Simulation of a poker game and the odds of a win given the river, your hand and opponent's hands*
-
-- Currently teaching myself Python while building smaller projects along the way to document learning of key concepts in python
+*Python Monte Carlo Simulation of a poker game and the odds of a Rocket launch being between 2000 and 2300ft*
+- Self taught python over the course of 3 months in the first semester of first Year to build the Monte carlo simulation
