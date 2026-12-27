@@ -9,4 +9,4 @@ This site collects my engineering projects, coursework and experience.
 - [Education](education.html)
 - [CV (PDF)](CV.pdf)
 
-Contact: egyjk14@nottingham.ac.uk |+4475323935572 |www.linkedin.com/in/jacob-kananura| github.com/jacobkananura
+Contact: jacobkananura3@gmail.com | egyjk14@nottingham.ac.uk | +4475323935572 | www.linkedin.com/in/jacob-kananura
