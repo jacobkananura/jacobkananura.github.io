@@ -22,8 +22,9 @@ Ulitising applications such as:
  - Excel to plot and document aircraft empty weights, passenger counts and ranges to compare to our given values
  - Word to explain the process of the preliminary weight analysis and constraint analysis while accounting for the audience: a University lecturer
 
-*Brushless Motor Design in Catia V5*:
+*Brushless Motor Design and implementation in a propeller in Catia V5*:
 - Designed and assembled a brushless motor in Catia given a mixture of technical drawings, images and instructions to be used in a propeller
+- Ensured no collisions between parts while adding roatating parts, stationary parts and the propeller to a master 
 
 ## Individual Projects:
 *Python Monte Carlo Simulation of a poker game and the odds of a Rocket launch being between 2000 and 2300ft*
